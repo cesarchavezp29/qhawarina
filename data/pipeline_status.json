@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-03",
   "supermarket": {
     "passed": false,
     "errors": [
-      "No snapshot for today (2026-12-01) — scraper may have failed or not yet run"
+      "No snapshot for today (2026-12-03) — scraper may have failed or not yet run"
     ]
   },
-  "run_time": "2026-12-01T21:50:27.051020"
+  "run_time": "2026-12-03T02:56:26.201174"
 }
