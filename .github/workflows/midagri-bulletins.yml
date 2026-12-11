@@ -28,7 +28,7 @@ jobs:
           python-version: '3.11'
 
       - name: Install dependencies
-        run: pip install -e .
+        run: pip install -e . openpyxl
 
       - name: Restore the archive
         run: |
@@ -39,12 +39,16 @@ jobs:
           fi
           find data/raw/midagri -name '*.pdf' | wc -l
 
-      - name: Download new bulletins
-        run: |
-          python scripts/download_midagri_bulletins.py --max-pages 2
-          python scripts/download_poultry_bulletins.py --max-pages 2
+      - name: Download wholesale bulletins
+        continue-on-error: true
+        run: python scripts/download_midagri_bulletins.py --max-pages 2
+
+      - name: Download poultry bulletins
+        continue-on-error: true
+        run: python scripts/download_poultry_bulletins.py --max-pages 2
 
       - name: Save to the archive branch
+        if: always()
         run: |
           set -e
           work=$(mktemp -d)
