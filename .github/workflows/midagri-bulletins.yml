@@ -1,0 +1,66 @@
+name: MIDAGRI bulletins
+
+# Saves the daily MIDAGRI bulletins (wholesale prices and poultry) in the cloud,
+# whether or not the local machine is on. PDFs and their manifests are kept in the
+# orphan branch "bulletins" so the main branch stays small.
+on:
+  schedule:
+    - cron: '30 23 * * *'   # 18:30 Lima
+    - cron: '0 4 * * *'     # 23:00 Lima (second try)
+  workflow_dispatch:
+
+concurrency:
+  group: midagri-bulletins
+  cancel-in-progress: false
+
+jobs:
+  download:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install -e .
+
+      - name: Restore the archive
+        run: |
+          git fetch origin bulletins:bulletins 2>/dev/null || echo "no archive yet"
+          mkdir -p data/raw/midagri
+          if git show-ref --verify --quiet refs/heads/bulletins; then
+            git archive bulletins | tar -x -C data/raw/midagri
+          fi
+          find data/raw/midagri -name '*.pdf' | wc -l
+
+      - name: Download new bulletins
+        run: |
+          python scripts/download_midagri_bulletins.py --max-pages 2
+          python scripts/download_poultry_bulletins.py --max-pages 2
+
+      - name: Save to the archive branch
+        run: |
+          set -e
+          work=$(mktemp -d)
+          if git show-ref --verify --quiet refs/heads/bulletins; then
+            git worktree add "$work" bulletins
+          else
+            git worktree add --detach "$work"
+            git -C "$work" checkout --orphan bulletins
+            git -C "$work" rm -rfq . || true
+          fi
+          cd data/raw/midagri
+          find . \( -name '*.pdf' -o -name '*manifest*.csv' \) -print0 | cpio -0pdm "$work" 2>/dev/null
+          cd "$work"
+          git config user.name "Qhawarina Pipeline"
+          git config user.email "pipeline@qhawarina.pe"
+          git add -A
+          git diff --staged --quiet && echo "nothing new" || git commit -q -m "bulletins: $(date -u +%Y-%m-%d)"
+          git push origin bulletins
+          find . -name '*.pdf' | wc -l
