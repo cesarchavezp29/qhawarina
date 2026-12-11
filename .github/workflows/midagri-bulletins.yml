@@ -60,7 +60,7 @@ jobs:
             git -C "$work" rm -rfq . || true
           fi
           cd data/raw/midagri
-          find . \( -name '*.pdf' -o -name '*manifest*.csv' \) -print0 | cpio -0pdm "$work" 2>/dev/null
+          find . \( -name '*.pdf' -o -name '*manifest*.csv' -o -name '*.parquet' \) -print0 | cpio -0pdm "$work" 2>/dev/null
           cd "$work"
           git config user.name "Qhawarina Pipeline"
           git config user.email "pipeline@qhawarina.pe"
