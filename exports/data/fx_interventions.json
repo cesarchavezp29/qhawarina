@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-12T18:47:08.917909",
+    "generated_at": "2026-12-13T18:16:41.445077",
     "sources": {
       "spot": "PD04659MD — Compras netas spot BCRP (Mill. USD)",
       "swaps": "PD04660MD — Swaps cambiarios netos BCRP (Mill. USD)",
@@ -20,8 +20,8 @@
       "bvl": "Puntos del índice",
       "reference_rate": "Tasa de política monetaria anual (%)"
     },
-    "coverage": "2020-01-01 a 2026-12-12",
-    "n_days_daily": 521,
+    "coverage": "2020-01-01 a 2026-12-13",
+    "n_days_daily": 520,
     "n_months_monthly": 84
   },
   "latest": {
@@ -35,17 +35,6 @@
     "bvl": 51021.0
   },
   "daily_series": [
-    {
-      "date": "2024-12-13",
-      "spot_net_purchases": 0.0,
-      "swaps_net": 0.0,
-      "total_intervention": 0.0,
-      "fx": 3.7355,
-      "reference_rate": 5.0,
-      "bond_sol_10y": 6.6,
-      "bond_usd_10y": 5.682,
-      "bvl": 29757.0
-    },
     {
       "date": "2024-12-16",
       "spot_net_purchases": 0.0,
