@@ -1,4 +1,4 @@
-﻿# Fuente: Qhawarina (qhawarina.pe) | CC BY 4.0 | Generado: 2026-12-20
+﻿# Fuente: Qhawarina (qhawarina.pe) | CC BY 4.0 | Generado: 2026-12-21
 date,fx,spot_net_purchases,swaps_net,total_intervention,reference_rate,bond_sol_10y,bond_usd_10y,bvl
 2024-12-23,3.7278,0.0,0.0,0.0,5.0,6.74,5.873,29040.0
 2024-12-24,3.7297,0.0,0.0,0.0,5.0,6.73,5.885,29129.0
@@ -520,3 +520,4 @@ date,fx,spot_net_purchases,swaps_net,total_intervention,reference_rate,bond_sol_
 2026-12-16,3.4763,0.0,0.0,0.0,4.5,7.093,6.189,47842.0
 2026-12-17,3.4706,0.0,0.0,0.0,4.5,7.093,6.189,49180.0
 2026-12-18,3.4706,,,0.0,4.5,7.093,6.189,49180.0
+2026-12-21,3.4706,,,0.0,4.5,7.093,6.189,49180.0
