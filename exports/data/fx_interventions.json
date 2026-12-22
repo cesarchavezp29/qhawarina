@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-21T11:03:31.436829",
+    "generated_at": "2026-12-22T10:40:19.920538",
     "sources": {
       "spot": "PD04659MD — Compras netas spot BCRP (Mill. USD)",
       "swaps": "PD04660MD — Swaps cambiarios netos BCRP (Mill. USD)",
@@ -20,19 +20,19 @@
       "bvl": "Puntos del índice",
       "reference_rate": "Tasa de política monetaria anual (%)"
     },
-    "coverage": "2020-01-01 a 2026-12-21",
-    "n_days_daily": 521,
+    "coverage": "2020-01-01 a 2026-12-22",
+    "n_days_daily": 522,
     "n_months_monthly": 84
   },
   "latest": {
-    "date": "2026-12-17",
-    "fx": 3.4706,
-    "spot_net_purchases": 0.0,
-    "swaps_net": 0.0,
+    "date": "2026-12-18",
+    "fx": 3.4756,
+    "spot_net_purchases": null,
+    "swaps_net": null,
     "reference_rate": 4.5,
     "bond_sol_10y": null,
     "bond_usd_10y": null,
-    "bvl": 49180.0
+    "bvl": null
   },
   "daily_series": [
     {
@@ -5749,7 +5749,7 @@
       "spot_net_purchases": null,
       "swaps_net": null,
       "total_intervention": 0.0,
-      "fx": 3.4706,
+      "fx": 3.4756,
       "reference_rate": 4.5,
       "bond_sol_10y": 7.093,
       "bond_usd_10y": 6.189,
@@ -5760,7 +5760,18 @@
       "spot_net_purchases": null,
       "swaps_net": null,
       "total_intervention": 0.0,
-      "fx": 3.4706,
+      "fx": 3.4756,
+      "reference_rate": 4.5,
+      "bond_sol_10y": 7.093,
+      "bond_usd_10y": 6.189,
+      "bvl": 49180.0
+    },
+    {
+      "date": "2026-12-22",
+      "spot_net_purchases": null,
+      "swaps_net": null,
+      "total_intervention": 0.0,
+      "fx": 3.4756,
       "reference_rate": 4.5,
       "bond_sol_10y": 7.093,
       "bond_usd_10y": 6.189,
@@ -6769,12 +6780,12 @@
       "spot_net_purchases": 0.0,
       "swaps_net": 0.0,
       "total_intervention": 0.0,
-      "fx_avg": 3.473,
+      "fx_avg": 3.4732,
       "bond_sol_avg": 7.117,
       "bond_usd_avg": 6.224,
       "bvl_end": 49180.0,
       "reference_rate": 4.5,
-      "n_days": 15
+      "n_days": 16
     }
   ]
 }
