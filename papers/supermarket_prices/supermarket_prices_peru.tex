@@ -1,0 +1,240 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[utf8]{inputenc}\usepackage[T1]{fontenc}\usepackage[bitstream-charter]{mathdesign}
+\usepackage[english]{babel}
+\usepackage{amsmath,booktabs,array,graphicx,float,caption,subcaption,setspace,natbib,adjustbox}
+\usepackage[colorlinks=true,linkcolor=black,citecolor=black,urlcolor=blue,pdftitle={Daily Supermarket Prices and Inflation in Lima},pdfauthor={Carlos Chavez}]{hyperref}
+\captionsetup{font=small,labelfont=bf,skip=5pt}\captionsetup[subfigure]{font=small,labelfont=normalfont}
+\onehalfspacing\emergencystretch=2em
+\newcommand{\notes}[1]{\par\vspace{3pt}\begin{minipage}{\linewidth}\footnotesize\setstretch{1}\emph{Notes:} #1\end{minipage}}
+\newcommand{\tabfile}[1]{\small\setstretch{1.08}\begin{adjustbox}{max width=\linewidth}\input{#1}\end{adjustbox}}
+\title{\textbf{Daily Supermarket Prices and Inflation in Lima}}
+\author{Carlos Chavez\thanks{Center for the Economics of Human Development, Department of Economics, University of Chicago. Email: \href{mailto:cchavezpadilla@uchicago.edu}{cchavezpadilla@uchicago.edu}. The daily series is published at \href{https://qhawarina.pe}{qhawarina.pe}.}}
+\date{December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}\noindent
+In this paper I build a daily index of the prices that three supermarkets of Lima publish online and I compare it with the consumer price index of the National Institute of Statistics (INEI) in the same seven groups of packaged products. Between April and November 2026 my index rises 1.84\% and that of INEI 1.61\%. However, when each group is examined the two move apart, sugar and sweets rise much more in INEI and personal care much more in the supermarkets. I also find that every month the usual price of 30\% of the products changes, almost half of the times downwards, and that on an average day 11\% are on offer. This means that online prices allow us to follow day by day what happens in these stores, but they do not replace the official figure of each group.
+\end{abstract}
+\noindent\textbf{Keywords:} online prices, inflation, supermarkets, price changes, sales, Peru.\par
+\noindent\textbf{JEL codes:} C43, C81, E31, L81.
+
+\section{Introduction}
+In Peru inflation is known once a month, when the National Institute of Statistics (INEI) publishes the consumer price index on the first day of the following month. If a product rises on the 3rd, that rise appears in an official figure almost four weeks later, and as the figure is only one for the whole month it is not known either on which days it occurred. The supermarkets, on the other hand, change the prices of their web pages on any day, and anybody can see them, for this reason it is worth asking if with those prices it is possible to follow inflation day by day, and if what is seen in them is similar to what INEI publishes afterwards.
+
+In this paper I answer that question for the packaged products of Lima. I use the online prices of Plaza Vea, Metro and Wong since February 2026, which are around 26 thousand products among groceries, drinks, household cleaning and personal care, and with them I build a daily index of seven groups that weigh 14.42\% in the basket of INEI for Lima.
+
+The first result is that the two indices end close to each other. Between April and November 2026 that of the supermarkets rises 1.84\% and that of INEI 1.61\%, and in five of the seven months they move in the same direction. The second result is that this closeness is not repeated within the groups. Sugar and sweets rise 8.24\% in INEI and only 1.62\% in the supermarkets, whereas with personal care the opposite occurs, it rises 1.41\% in INEI and 4.19\% in the supermarkets, and in the total one difference partly hides the other. Moreover, if for each group it is assumed that prices will rise the same as in the average of the previous twelve months, one gets closer to INEI than with the prices of the supermarkets.
+
+What the index does allow is to see the month while it occurs. In December prices continued rising until the 9th and from then until the 27th they fell 0.85\%, a movement that the official figure of December will not show even when it is published, because it is an average of the whole month.
+
+The same data show how the supermarkets set their prices. Every month the usual price of 30\% of the products changes, which is equivalent to a price that lasts around three months, and almost half of these changes are falls. In addition, on an average day 11\% of the products are on offer, and there are dates on which they are many more, as in the middle of July, before the national holidays, when they reached 20.52\%, and on Black Friday, with 18.83\%.
+
+These results are useful for the families that buy in these stores, for the journalists who inform about prices before the figure of the month, and for the central bank and the researchers who want to know on which days prices move and not only how much they rose on average.
+
+\section{Literature Review}
+The use of prices from the internet to measure inflation starts with the Billion Prices Project. \citet{cavallo2013} compares the prices of online supermarkets with the official indices of five countries of Latin America and finds that in Brazil, Chile, Colombia and Venezuela the two are similar, but that in Argentina online inflation was around three times the official one. \citet{cavallorigobon2016} extend the comparison to many more countries and show that online prices follow the official indices and that in some cases they move before. Now, one could think that the prices of the web page are not those of the store, and \citet{cavallo2017} compares the two in 56 firms of 10 countries and finds that they are equal around 72\% of the time for the products that are sold on both sides.
+
+From this, several papers ask if these prices help to know inflation earlier, and they find that they do, see \citet{harchaoui2018} for the United States, \citet{aparicio2020} for several countries and \citet{macias2023} for food in Poland. In the case of Peru, \citet{bueno2023} use the prices of supermarkets that the Central Reserve Bank has downloaded since 2020 and find that the annual change of processed food has a correlation of 71.4\% with that of INEI. However, their interest is in the patterns with which the price of each product changes, and they do not build a daily index or compare it group by group. In this paper I do both things, and I add alcoholic drinks, household cleaning and personal care.
+
+The second literature studies how often prices change, where the result depends a lot on what is done with the offers. \citet{nakamura2008} find that in the United States the median duration of a price goes from around four and a half months to between 8 and 11 months when the sales are removed. \citet{eichenbaum2011} propose the reference price, which is the one that is repeated the most in a quarter, and \citet{kehoe2015} show that many changes are temporary and that afterwards the price returns to the one it had. The usual price that I use follows this idea, with the difference that it only looks at the last four weeks, as the index is calculated every day without knowing the days that come. \citet{cavallo2018} also finds that the very small changes that appear in other databases are due to the way in which the data are collected, and that with online prices they are much less frequent.
+
+Finally, there is the problem of chaining prices of days that are very close. \citet{ivancic2011} and \citet{dehaan2011} show, with data from the cash registers of supermarkets, that the offers can move a chained index away from the true change of prices, because families buy much more when there is an offer. In my data there are no quantities, and that problem cannot appear in the same way, but the question remains of what to do with the products that are missing some days, which I answer in the robustness checks.
+
+\section{Data and Methodology}\label{s:data}
+\subsection{Data}
+The prices come from the online catalogues of Plaza Vea, Metro and Wong in Lima, which have been read once a day since 10 February 2026. For each product the price, the barcode, the unit of sale, the category of the store and whether it is available are saved. I use the data until 27 December, and in that period there is a reading on 309 of the 321 days. A product is a reference of the store with its barcode and its unit of sale, therefore if a bottle goes from 1 liter to 900 milliliters it is treated as another product and its price is not compared with the previous one.
+
+\begin{table}[H]\centering\caption{Products and categories}\label{t:data}
+\tabfile{t_data.tex}
+\notes{Products read on 26 December 2026. The weights are those of the consumer price index of Lima, base December 2021, see \citet{inei2022}. The categories are the final ones of each store, such as rice or shampoo.}\end{table}
+
+Table~\ref{t:data} shows the products that were read on 26 December. Of the 26,334 products, 11,210 are from Wong, 8,329 from Metro and 6,795 from Plaza Vea. The seven groups are those of the consumer price index of Lima, and the ones that weigh the most are bread and cereals and personal care, which together are more than half. Fresh food is not included, because in Lima many families buy it in markets, and neither are panettone and Easter eggs, which are sold off when their season ends, nor cigarettes, which INEI puts in another group.
+
+There are days on which the reading was incomplete, as can be seen in Figure~\ref{f:reads}. A day is considered as read for a store and a group when at least half of its normal products were read, and if that number is not reached what changed is recorded on the next day that is read. Between April and August the good readings are 96.59\%, whereas in October they are only 56.1\%, which means that the changes of October have a less precise date than those of other months.
+
+\begin{figure}[H]\centering\includegraphics[width=.84\linewidth]{reads.pdf}
+\caption{Products read by store}\label{f:reads}
+\notes{Packaged products of the seven groups, from 10 February to 27 December 2026.}\end{figure}
+
+The second source is the technical reports of INEI, from which I take the monthly change of the same seven groups in the consumer price index of Lima. INEI does not publish an index that joins only these seven groups, therefore I build it with its weights, and it is the one that I call the index of INEI when I talk about the total. The last observation is that of November 2026.
+
+\subsection{Usual Price}
+The price of a supermarket changes for two different reasons. The first one is that the store sets a new price and keeps it, and the second one is an offer of a few days, which ends and leaves the price as it was. For inflation the first one is what matters the most, and to separate it from the second one I calculate the usual price of each product $i$ on each day $t$, which is the price that was repeated the most in the last 28 days,
+\begin{equation}\label{e:usual}
+p^{*}_{it}=\operatorname{mode}\left\{p_{is}:\; t-27\le s\le t\right\},
+\end{equation}
+as long as the product was read at least 7 times in those days. If two prices are repeated the same number of times I use the higher one.
+
+\begin{figure}[H]\centering\includegraphics[width=.84\linewidth]{example.pdf}
+\caption{Price charged and usual price of a product}\label{f:example}
+\notes{Packaged small French bread of 550 grams, Plaza Vea.}\end{figure}
+
+In Figure~\ref{f:example} it can be seen how it works with a packaged bread. When there is a short offer the price charged falls and the usual price stays the same, and when the store raises the price and keeps it the usual price also rises, but up to two weeks later, which is what the new price takes to be the most repeated one. For the same reason, if an offer lasts more than two weeks the usual price also falls.
+
+\subsection{Index}
+The index is built in three steps. In the first one the change of the usual price is averaged over the products of each category $k$ of a store, for example rice or detergents,
+\begin{equation}\label{e:cat}
+d_{kt}=\frac{1}{N_{kt}}\sum_{i\in k}\ln\frac{p^{*}_{it}}{p^{*}_{it'_i}},
+\end{equation}
+where $t'_i$ is the previous day read on which the product had a usual price, and $N_{kt}$ is the number of products, which has to be at least five. The products have the same weight, given that the stores do not publish how much they sell of each one. In the second step the categories of each store $s$ in group $g$ are averaged, and then the stores,
+\begin{equation}\label{e:group}
+D_{gt}=\frac{1}{S_{gt}}\sum_{s}\frac{1}{K_{sgt}}\sum_{k\in(s,g)}d_{kt},
+\end{equation}
+where $K_{sgt}$ is the number of categories with a change calculated on that day and $S_{gt}$ that of stores. With this each category weighs the same within its store, since if they weighed by the number of products chocolates, which are hundreds, would dominate sugar, which is a few bags. In the third step the seven groups are joined with the weights $w_g$ of INEI,
+\begin{equation}\label{e:index}
+I_t=I_{t-1}\exp\Big(\sum_g w_g D_{gt}\Big),\qquad \sum_g w_g=1.
+\end{equation}
+The index is equal to 100 in the average of April 2026, and the value of each month is the average of its days. The other rules are in the Appendix.
+
+I also calculate an index of the price charged, which includes the offers,
+\begin{equation}\label{e:charged}
+C_t=I_t\exp\Big(\sum_g w_g G_{gt}\Big),
+\end{equation}
+where $G_{gt}$ is the average of $\ln(p_{it}/p^{*}_{it})$ in group $g$. A product is on offer when its price charged is more than 1\% below its usual price.
+
+\subsection{Comparison with INEI}
+The comparison is made with the monthly changes. If $\pi_m$ is the change of my index in month $m$ and $\pi^{\mathrm{INEI}}_m$ is that of INEI, the mean distance between the two is
+\begin{equation}\label{e:mae}
+\mathrm{MD}=\frac{1}{M}\sum_{m}\left|\pi_m-\pi^{\mathrm{INEI}}_m\right|,
+\end{equation}
+which is measured in percentage points. I calculate it for the seven groups together, with seven months, and also for each group, where the average uses the 49 combinations of group and month. To know if a distance is large or small I use as a reference a rule that does not need prices of supermarkets, and that consists in assuming that every month prices rise the same as the average of the previous twelve months of INEI. I decided the rules of the index in December 2026, when the data of these months were already known, therefore the results describe this period and they are not a forecast.
+
+\section{Results}\label{s:results}
+\subsection{Main Results}
+Figure~\ref{f:index} shows the two indices. Until July they almost do not move, from August the two rise, and in November that of the supermarkets reaches 101.84 and that of INEI 101.61.
+
+In December, when there is still no official figure, the index of the supermarkets continues rising until the 9th, when it reaches 102.61, and then it falls to 101.74 on the 27th. Even with this fall, the average of December is 0.41\% higher than that of November.
+
+\begin{figure}[H]\centering
+\begin{subfigure}[t]{.49\linewidth}\centering\includegraphics[width=\linewidth]{levels.pdf}\caption{Level}\end{subfigure}\hfill
+\begin{subfigure}[t]{.49\linewidth}\centering\includegraphics[width=\linewidth]{changes.pdf}\caption{Monthly change}\end{subfigure}
+\caption{Supermarket index and INEI}\label{f:index}
+\notes{April 2026 = 100. The point of INEI is drawn in the middle of each month. December goes until the 27th.}\end{figure}
+
+In Table~\ref{t:months} it can be seen that the two indices have the same sign in five of the seven months, and that in September they rise almost the same, 0.55\% and 0.54\%. The largest difference is that of July, when INEI rises 0.12\% and that of the supermarkets falls 0.45\%. One possible explanation would be the offers of the national holidays, which lower the usual price if they last more than two weeks, but the data do not support it, as in July the usual price of 16.6\% of the products fell, almost the same as in June, with 16.2\%. What is observed is that in July the seven groups fall in the supermarkets, that is, it is not a matter of only one type of product.
+
+\begin{table}[H]\centering\caption{Monthly changes (\%)}\label{t:months}
+\tabfile{t_months.tex}
+\notes{Seven groups with the weights of INEI. The difference is in percentage points and is calculated before rounding.}\end{table}
+
+The mean distance between the two indices is 0.22 points, and that of the rule that repeats the average of the previous twelve months is 0.19. This means that to get the change of one month right the index is not better than that rule. Where they differ is in what they accumulate, as the rule adds up to only 0.40\% between April and November, when INEI rose 1.61\% and my index 1.84\%. In addition, the two sources do not fail in the same months, and if they are averaged in equal parts the distance falls to 0.13 points.
+
+\subsection{Results by Group}
+When the seven groups are separated the story is another one, as Table~\ref{t:groups} and Figure~\ref{f:groups} show. The case where the two indices are most similar is that of non-alcoholic drinks, which rise 1.25\% in the supermarkets and 1.23\% in INEI. In bread and cereals and in alcoholic drinks the difference is less than one point, and in both INEI rises more. In the other four groups the difference is above one point.
+
+\begin{table}[H]\centering\caption{Results by group}\label{t:groups}
+\tabfile{t_groups.tex}
+\notes{The mean distance is in percentage points, for the index and for the average of the previous twelve months of INEI, with the monthly changes from May to November 2026. The correlation is that of the index with INEI in the same months. The difference is calculated before rounding.}\end{table}
+
+The largest difference is that of sugar and sweets, which rise 8.24\% in INEI and 1.62\% in the supermarkets. This group has sugar, which is around two fifths of its weight in the basket of INEI, and also chocolates, jams and ice cream, which are most of the categories in the stores. One could think then that the difference only comes from that mix, but sugar did not move in the same way either. In September INEI recorded in Lima a rise of 16.2\% in brown sugar and of 10.4\% in white sugar, whereas the 51 bags of brown and white sugar that are followed in the three stores fell 0.88\% in that month, and only in November they rose, 2.62\%. One possible explanation is that INEI also collects prices in markets and small shops, where the price may have changed before, and that the supermarkets take longer to pass on the rise.
+
+\begin{figure}[H]\centering
+\begin{subfigure}[t]{.41\linewidth}\centering\includegraphics[width=\linewidth]{class_0111.pdf}\caption{Bread and cereals}\end{subfigure}\hfill
+\begin{subfigure}[t]{.41\linewidth}\centering\includegraphics[width=\linewidth]{class_0115.pdf}\caption{Oils and fats}\end{subfigure}\\[2pt]
+\begin{subfigure}[t]{.41\linewidth}\centering\includegraphics[width=\linewidth]{class_0118.pdf}\caption{Sugar and sweets}\end{subfigure}\hfill
+\begin{subfigure}[t]{.41\linewidth}\centering\includegraphics[width=\linewidth]{class_012.pdf}\caption{Non-alcoholic drinks}\end{subfigure}\\[2pt]
+\begin{subfigure}[t]{.41\linewidth}\centering\includegraphics[width=\linewidth]{class_021.pdf}\caption{Alcoholic drinks}\end{subfigure}\hfill
+\begin{subfigure}[t]{.41\linewidth}\centering\includegraphics[width=\linewidth]{class_0561.pdf}\caption{Household cleaning}\end{subfigure}\\[2pt]
+\begin{subfigure}[t]{.41\linewidth}\centering\includegraphics[width=\linewidth]{class_1213.pdf}\caption{Personal care}\end{subfigure}
+\caption{Supermarket index and INEI by group}\label{f:groups}
+\notes{April 2026 = 100. Each panel has its own scale.}\end{figure}
+
+The second case is that of oils and fats, which rise 2.88\% in the supermarkets and fall 0.69\% in INEI. Here the rise comes from butter and margarine, with 4.88\%, since vegetable oils rise only 0.52\%. The third one is that of personal care, which rises 4.19\% in the supermarkets and 1.41\% in INEI, and where shampoos, 5.38\%, deodorants, 7.43\%, and hair dyes, 8.61\%, rise. This group is the one that moves the total the most, as it weighs 27.65\% of the seven. Finally, household cleaning rises 0.22\% in the supermarkets and 1.27\% in INEI.
+
+If these differences are joined with their weights, sugar and sweets lower my index by 0.41 points with respect to that of INEI and personal care raises it by 0.77, and for this reason the two totals end closer than their parts are. Group by group the mean distance is 0.58 points, and the rule of the previous twelve months gives 0.33. Only in sugar and sweets, where INEI had a jump that no past average could anticipate, the index is closer than the rule, 1.19 against 1.29. Consequently, to know how much each group rose in Lima it is necessary to wait for the figure of INEI.
+
+\subsection{Price Changes}
+Table~\ref{t:facts} shows how often the supermarkets change their prices. Between the end of one month and the end of the next one the usual price of 30.18\% of the products changes, which is equivalent to a duration of 2.78 months if the probability of changing were always the same. With the price charged 35.02\% change, that is, removing the short offers reduces the changes, but not by much. In the United States prices without sales last between 8 and 11 months, see \citet{nakamura2008}, although they use another measure and other products, and in mine an offer of more than two weeks counts as a new price. By groups, the one that changes the most is personal care, with 38.33\% per month, then alcoholic drinks, with 34.97\%, and the one that changes the least is household cleaning, with 22.92\%.
+
+\begin{table}[H]\centering\caption{Price changes and offers}\label{t:facts}
+\tabfile{t_facts.tex}
+\notes{Share of products whose price at the end of a month is different from that at the end of the previous month, from April to November 2026. The two prices use the same products. The duration is $-1/\ln(1-f)$, where $f$ is the share of the first column. The increases and the median changes are those of the usual price. The offers are the share of products on offer on an average day and their median discount. All the products weigh the same.}\end{table}
+
+The changes are large and go in the two directions. Of all of them 54.04\% are rises, with a median of 9.17\%, and the rest are falls, with a median of 9.81\%, and only 29.19\% of the changes are of less than 5\%, as can be seen in Figure~\ref{f:sizes}. This allows us to understand why the index moves so little when the prices of the products move so much, since in any month almost as many products rise as fall and what remains in the average is small.
+
+\begin{figure}[H]\centering\includegraphics[width=.84\linewidth]{sizes.pdf}
+\caption{Size of the price changes}\label{f:sizes}
+\notes{Changes different from zero between the ends of two consecutive months, from April to November 2026.}\end{figure}
+
+\subsection{Offers}
+On an average day 11.07\% of the products are on offer, with a median discount of 10.75\%. Personal care and alcoholic drinks are the groups with more offers, around 14\%, and household cleaning is the one that has the fewest, with 7.04\%.
+
+\begin{figure}[H]\centering\includegraphics[width=.84\linewidth]{offers.pdf}
+\caption{Products on offer}\label{f:offers}
+\notes{Share of products whose price charged is more than 1\% below their usual price, with the weights of INEI for the seven groups.}\end{figure}
+
+Figure~\ref{f:offers} shows how the offers change during the year. The normal thing is that around 10\% of the products are on offer, but there are campaigns in which this share doubles, and the largest ones are that of 16 July, before the national holidays, with 20.52\%, and that of 27 November, on Black Friday, with 18.83\%. The lowest level is that of 28 September, with 4.30\%, and on 27 December, after Christmas, 8.37\% are on offer.
+
+\section{Robustness Checks}\label{s:robust}
+\subsection{Price Charged}
+A natural question is why not simply use the price charged on each day. Figure~\ref{f:drift} compares it with the usual price in two ways, without chaining, as in equation \eqref{e:charged}, and chaining the change from one day read to the next one.
+
+\begin{figure}[H]\centering\includegraphics[width=.84\linewidth]{drift.pdf}
+\caption{Usual price and price charged}\label{f:drift}
+\notes{April 2026 = 100. The price charged without chaining is the average of the last seven days.}\end{figure}
+
+With the price charged without chaining the rise from April to November is 1.68\%, and chained it is 2.25\%, and the two move with every campaign of offers. If in the chained index each product is compared with the last price that it had, even if it was missing for several days, the rise falls to 1.38\%. They are the same prices, and nevertheless the result changes by 0.86 points only by the way of treating the products that are missing. In Table~\ref{t:robust} it is observed that the chained index is as close to INEI as that of the usual price in the total, with 0.21 points, but group by group it is further away, 0.94 against 0.58, and this is the reason why I use the usual price.
+
+\subsection{Alternative Specifications}
+Table~\ref{t:robust} also shows what happens when the rules of the index are changed. With windows of 21 and 42 days, instead of 28, the rise is 1.61\% and 1.97\% and the distance to INEI almost does not change, whereas with 14 days the rise is 1.92\% but the distance goes from 0.22 to 0.39 points. The minimum number of products by category matters more, as with all the categories the index rises 2.02\%, and with those that have at least ten products it rises 1.22\%. And if in the ties the lower price is used instead of the higher one the rise is 1.08\%, the smallest of these.
+
+\begin{table}[H]\centering\caption{Alternative specifications}\label{t:robust}
+\tabfile{t_robust.tex}
+\notes{Mean distance to INEI in percentage points and correlation with it, with the monthly changes from May to November 2026. Group by group uses the 49 combinations of group and month. The minimum number of readings changes with the window, 4 with 14 days, 5 with 21 and 10 with 42. The last row is the average of the previous twelve months of INEI.}\end{table}
+
+In all the cases the index rises, and with the three stores it does so between 1.08\% and 2.02\%, a range where the 1.61\% of INEI is also found. Therefore, the difference of 0.23 points with which November ends depends on the rules that I chose, and with others that are equally reasonable it would be larger or smaller.
+
+The stores also matter. The rise comes mostly from Plaza Vea, which alone rises 2.16\%, whereas Metro rises 1.24\% and Wong 0.81\%. The average of the three separately is 1.40\%, lower than the 1.84\% of the index, and this occurs because on the days when a store could not be read the other two count in full. Without the cleaning products of Plaza Vea, which until 12 December included some of external sellers, the index rises 1.79\%.
+
+It can also be asked if the supermarkets move before INEI. With the data of each group, the correlation between the changes of the supermarkets in one month and those of INEI in the next one is 0.03, and in the opposite direction it is 0.23. With the seven groups together they are 0.27 and 0.88, although with only six pairs of months. If one of the two goes ahead it does not seem to be the supermarkets, and the advantage of the index is that it is known on the same day.
+
+The main limitation of this paper is that it has seven months and three stores, when many families of Lima buy in markets and small shops. Another limitation is that I do not know the quantities sold, and a brand that almost nobody buys weighs the same as the best-selling one of its category.
+
+\section{Conclusion}
+In this paper I build a daily index with the online prices of the packaged products of three supermarkets of Lima. Between April and November 2026 the index rises 1.84\% and that of INEI, for the same seven groups, 1.61\%.
+
+The results show that the closeness in the total hides large differences between groups. Sugar and sweets rise much more in INEI, personal care and oils and fats rise much more in the supermarkets, and only in non-alcoholic drinks the two coincide. The prices of these stores change often, around three of every ten products each month, and they fall almost as many times as they rise.
+
+For those who follow inflation, this implies that online prices are useful to know what is happening in the supermarkets in the current month, such as the rise of the beginning of December and the fall that came afterwards, and that the official figure is still necessary to know how much prices rose for the families of Lima, which also buy in other places. In addition, whoever builds an index of this type has to decide what to do with the offers and with the products that are missing, because with the same prices those decisions change the inflation that is found.
+
+\begin{thebibliography}{99}\setstretch{1}\setlength{\itemsep}{3pt}
+\bibitem[Aparicio and Bertolotto(2020)]{aparicio2020} Aparicio, D. and Bertolotto, M. I. (2020). Forecasting inflation with online prices. \emph{International Journal of Forecasting}, 36(2), 232--247. \url{https://doi.org/10.1016/j.ijforecast.2019.04.018}
+\bibitem[Bueno and Olivera(2023)]{bueno2023} Bueno, G. and Olivera, L. (2023). Patrones de precios de alimentos procesados. \emph{Revista Moneda}, 196, 47--55. Banco Central de Reserva del Perú. \url{https://www.bcrp.gob.pe/docs/Publicaciones/Revista-Moneda/moneda-196/moneda-196-07.pdf}
+\bibitem[Cavallo(2013)]{cavallo2013} Cavallo, A. (2013). Online and official price indexes: Measuring Argentina's inflation. \emph{Journal of Monetary Economics}, 60(2), 152--165. \url{https://doi.org/10.1016/j.jmoneco.2012.10.002}
+\bibitem[Cavallo(2017)]{cavallo2017} Cavallo, A. (2017). Are online and offline prices similar? Evidence from large multi-channel retailers. \emph{American Economic Review}, 107(1), 283--303. \url{https://doi.org/10.1257/aer.20160542}
+\bibitem[Cavallo(2018)]{cavallo2018} Cavallo, A. (2018). Scraped data and sticky prices. \emph{Review of Economics and Statistics}, 100(1), 105--119. \url{https://doi.org/10.1162/REST_a_00652}
+\bibitem[Cavallo and Rigobon(2016)]{cavallorigobon2016} Cavallo, A. and Rigobon, R. (2016). The Billion Prices Project: Using online prices for measurement and research. \emph{Journal of Economic Perspectives}, 30(2), 151--178. \url{https://doi.org/10.1257/jep.30.2.151}
+\bibitem[de Haan and van der Grient(2011)]{dehaan2011} de Haan, J. and van der Grient, H. A. (2011). Eliminating chain drift in price indexes based on scanner data. \emph{Journal of Econometrics}, 161(1), 36--46. \url{https://doi.org/10.1016/j.jeconom.2010.09.004}
+\bibitem[Eichenbaum et~al.(2011)]{eichenbaum2011} Eichenbaum, M., Jaimovich, N. and Rebelo, S. (2011). Reference prices, costs, and nominal rigidities. \emph{American Economic Review}, 101(1), 234--262. \url{https://doi.org/10.1257/aer.101.1.234}
+\bibitem[Harchaoui and Janssen(2018)]{harchaoui2018} Harchaoui, T. M. and Janssen, R. V. (2018). How can big data enhance the timeliness of official statistics? \emph{International Journal of Forecasting}, 34(2), 225--234. \url{https://doi.org/10.1016/j.ijforecast.2017.12.002}
+\bibitem[INEI(2022)]{inei2022} Instituto Nacional de Estadística e Informática (2022). \emph{Metodología del Índice de Precios al Consumidor de Lima Metropolitana, base diciembre 2021}. Lima.
+\bibitem[Ivancic et~al.(2011)]{ivancic2011} Ivancic, L., Diewert, W. E. and Fox, K. J. (2011). Scanner data, time aggregation and the construction of price indexes. \emph{Journal of Econometrics}, 161(1), 24--35. \url{https://doi.org/10.1016/j.jeconom.2010.09.003}
+\bibitem[Kehoe and Midrigan(2015)]{kehoe2015} Kehoe, P. and Midrigan, V. (2015). Prices are sticky after all. \emph{Journal of Monetary Economics}, 75, 35--53. \url{https://doi.org/10.1016/j.jmoneco.2014.12.004}
+\bibitem[Macias et~al.(2023)]{macias2023} Macias, P., Stelmasiak, D. and Szafranek, K. (2023). Nowcasting food inflation with a massive amount of online prices. \emph{International Journal of Forecasting}, 39(2), 809--826. \url{https://doi.org/10.1016/j.ijforecast.2022.02.007}
+\bibitem[Nakamura and Steinsson(2008)]{nakamura2008} Nakamura, E. and Steinsson, J. (2008). Five facts about prices: A reevaluation of menu cost models. \emph{Quarterly Journal of Economics}, 123(4), 1415--1464. \url{https://doi.org/10.1162/qjec.2008.123.4.1415}
+\end{thebibliography}
+
+\clearpage
+\appendix
+\setcounter{table}{0}\renewcommand{\thetable}{A\arabic{table}}
+\section{Rules of the Index}\label{a:rules}
+Table~\ref{t:rules} has the rules that are not in the text. The series that is published every day uses since 20 December only the prices read since 13 December, when external sellers started to be excluded completely, and on 27 December it is at 101.70, whereas that of this paper, which uses the complete 28 days in the whole period, is at 101.74.
+\begin{table}[H]\centering\caption{Rules of the index}\label{t:rules}
+\small\setstretch{1.08}
+\begin{tabular}{>{\raggedright\arraybackslash}p{.27\linewidth}>{\raggedright\arraybackslash}p{.65\linewidth}}
+\toprule
+Rule & What is done \\
+\midrule
+Product that is missing & Its usual price is still calculated with the days of the window in which it was read. If it loses the usual price and has one again within 60 days, it is compared with the last one that it had. \\
+Missing barcode & The last known barcode of that reference is used. \\
+Extreme changes & Changes of double or more, or of half or less, are excluded as reading errors. \\
+Day read & At least half of the median number of products of the last 28 accepted readings of that store and group. \\
+New normal number & A lower number is accepted after seven days in a row if the largest is at most 20\% above the smallest and none is below 30\% of the number of the first day. \\
+Categories & Those that exist on the first day of the index. New categories do not enter, and new products of those that exist do. \\
+Days without data & If no store has a valid change in a group, the change of that group on that day is zero. \\
+Products excluded & Panettone, Easter eggs, savory pastries, cigarettes and tobacco. \\
+Weights of the groups & Those of INEI for Lima, base December 2021, divided by their sum. \\
+\bottomrule
+\end{tabular}\end{table}
+\end{document}
