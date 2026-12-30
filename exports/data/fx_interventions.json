@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-29T11:30:18.405831",
+    "generated_at": "2026-12-30T11:07:55.806302",
     "sources": {
       "spot": "PD04659MD — Compras netas spot BCRP (Mill. USD)",
       "swaps": "PD04660MD — Swaps cambiarios netos BCRP (Mill. USD)",
@@ -20,53 +20,42 @@
       "bvl": "Puntos del índice",
       "reference_rate": "Tasa de política monetaria anual (%)"
     },
-    "coverage": "2020-01-01 a 2026-12-29",
+    "coverage": "2020-01-01 a 2026-12-30",
     "n_days_daily": 522,
     "n_months_monthly": 84
   },
   "latest": {
-    "date": "2026-12-23",
-    "fx": 3.4956,
+    "date": "2026-12-28",
+    "fx": 3.4986,
     "spot_net_purchases": 0.0,
     "swaps_net": 0.0,
     "reference_rate": 4.5,
-    "bond_sol_10y": 6.841,
-    "bond_usd_10y": 6.282,
-    "bvl": 49813.0
+    "bond_sol_10y": 6.846,
+    "bond_usd_10y": 6.846,
+    "bvl": 49333.0
   },
   "daily_series": [
-    {
-      "date": "2024-12-30",
-      "spot_net_purchases": 0.0,
-      "swaps_net": 0.0,
-      "total_intervention": 0.0,
-      "fx": 3.7667,
-      "reference_rate": 5.0,
-      "bond_sol_10y": 6.674,
-      "bond_usd_10y": 5.869,
-      "bvl": 29054.0
-    },
     {
       "date": "2024-12-31",
       "spot_net_purchases": null,
       "swaps_net": null,
       "total_intervention": 0.0,
-      "fx": 3.7667,
+      "fx": null,
       "reference_rate": 5.0,
-      "bond_sol_10y": 6.674,
-      "bond_usd_10y": 5.869,
-      "bvl": 29054.0
+      "bond_sol_10y": null,
+      "bond_usd_10y": null,
+      "bvl": null
     },
     {
       "date": "2025-01-01",
       "spot_net_purchases": null,
       "swaps_net": null,
       "total_intervention": 0.0,
-      "fx": 3.7667,
+      "fx": null,
       "reference_rate": 5.0,
-      "bond_sol_10y": 6.674,
-      "bond_usd_10y": 5.869,
-      "bvl": 29054.0
+      "bond_sol_10y": null,
+      "bond_usd_10y": null,
+      "bvl": null
     },
     {
       "date": "2025-01-02",
@@ -5730,7 +5719,7 @@
       "fx": 3.4956,
       "reference_rate": 4.5,
       "bond_sol_10y": 6.841,
-      "bond_usd_10y": 6.282,
+      "bond_usd_10y": 6.841,
       "bvl": 49813.0
     },
     {
@@ -5738,10 +5727,10 @@
       "spot_net_purchases": 0.0,
       "swaps_net": 0.0,
       "total_intervention": 0.0,
-      "fx": 3.4956,
+      "fx": 3.4917,
       "reference_rate": 4.5,
       "bond_sol_10y": 6.834,
-      "bond_usd_10y": 6.292,
+      "bond_usd_10y": 6.834,
       "bvl": 49837.0
     },
     {
@@ -5749,33 +5738,44 @@
       "spot_net_purchases": null,
       "swaps_net": null,
       "total_intervention": 0.0,
-      "fx": 3.4956,
+      "fx": 3.4917,
       "reference_rate": 4.5,
       "bond_sol_10y": 6.834,
-      "bond_usd_10y": 6.292,
+      "bond_usd_10y": 6.834,
       "bvl": 49837.0
     },
     {
       "date": "2026-12-28",
-      "spot_net_purchases": null,
-      "swaps_net": null,
+      "spot_net_purchases": 0.0,
+      "swaps_net": 0.0,
       "total_intervention": 0.0,
-      "fx": 3.4956,
+      "fx": 3.4986,
       "reference_rate": 4.5,
-      "bond_sol_10y": 6.834,
-      "bond_usd_10y": 6.292,
-      "bvl": 49837.0
+      "bond_sol_10y": 6.846,
+      "bond_usd_10y": 6.846,
+      "bvl": 49333.0
     },
     {
       "date": "2026-12-29",
       "spot_net_purchases": null,
       "swaps_net": null,
       "total_intervention": 0.0,
-      "fx": 3.4956,
+      "fx": 3.4986,
       "reference_rate": 4.5,
-      "bond_sol_10y": 6.834,
-      "bond_usd_10y": 6.292,
-      "bvl": 49837.0
+      "bond_sol_10y": 6.846,
+      "bond_usd_10y": 6.846,
+      "bvl": 49333.0
+    },
+    {
+      "date": "2026-12-30",
+      "spot_net_purchases": null,
+      "swaps_net": null,
+      "total_intervention": 0.0,
+      "fx": 3.4986,
+      "reference_rate": 4.5,
+      "bond_sol_10y": 6.846,
+      "bond_usd_10y": 6.846,
+      "bvl": 49333.0
     }
   ],
   "monthly_series": [
@@ -6780,12 +6780,12 @@
       "spot_net_purchases": 0.0,
       "swaps_net": 0.0,
       "total_intervention": 0.0,
-      "fx_avg": 3.4761,
-      "bond_sol_avg": 6.961,
-      "bond_usd_avg": 6.24,
-      "bvl_end": 49837.0,
+      "fx_avg": 3.4783,
+      "bond_sol_avg": 6.954,
+      "bond_usd_avg": 6.341,
+      "bvl_end": 49333.0,
       "reference_rate": 4.5,
-      "n_days": 21
+      "n_days": 22
     }
   ]
 }
